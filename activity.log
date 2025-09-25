@@ -1805,3 +1805,4 @@
 2025-01-19 09:26:15 update schema migration
 2025-07-08 21:19:16 fix crash issue
 2025-07-14 10:09:37 fix crash issue
+2025-09-25 09:31:04 better error handling
