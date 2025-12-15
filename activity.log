@@ -769,3 +769,4 @@
 2025-11-19 14:55:14 restructure project
 2025-08-20 01:38:25 cleanup dependencies
 2025-01-10 07:33:18 update gitignore
+2025-12-16 00:45:39 fix encoding issue
