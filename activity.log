@@ -1250,3 +1250,4 @@
 2025-02-24 00:12:27 restructure project
 2025-03-13 04:17:39 clean project structure
 2025-11-12 12:59:42 remove legacy code
+2025-12-16 10:58:13 better error handling
